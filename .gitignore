@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# 项目运行时产生的文件
+reports/
+*.csv
+*.txt
+!requirements.txt
+!README.md
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# 虚拟环境
+venv/
+.env/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
